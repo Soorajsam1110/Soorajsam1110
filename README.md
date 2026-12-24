@@ -32,6 +32,7 @@ Machine Learning & Data Science
 Database & Tools
 
 "MySQL" "Git" "GitHub" "Shell Scripting"
+
 ---
 
 🚀 Featured Projects
