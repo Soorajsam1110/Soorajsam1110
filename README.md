@@ -19,7 +19,7 @@ I enjoy exploring new technologies, solving problems, and developing projects th
 
 Programming Languages
 
-"Python" "C" "C++" "Java" "JavaScript" "PHP" "MATLAB" "Assembly"
+"Python"  "C"  "C++"  "Java"  "JavaScript"  "PHP"  "MATLAB"  "Assembly"
 
 Web Development
 
