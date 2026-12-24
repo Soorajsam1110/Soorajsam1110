@@ -1,45 +1,40 @@
-Hi there, I'm Sooraj! 👋
+Hi there, I'm S Sooraj Sam! 👋
 
-Computer Science Engineering Student | AI/ML Enthusiast | Robotics Learner
+Computer Science and Engineering Student | Aspiring Software Developer
 
-I'm a Computer Science and Engineering student passionate about building practical solutions through software development, machine learning, and robotics.
+I'm an undergraduate Computer Science and Engineering student with a strong interest in building practical technology solutions through software development, Artificial Intelligence, and Machine Learning.
 
-I enjoy exploring new technologies, solving problems, and developing projects that connect software with real-world applications.
+Alongside my B.Tech in Computer Science and Engineering, I'm pursuing a Minor in Robotics, which allows me to explore the intersection of software, intelligent systems, and real-world robotic applications.
+
+I enjoy learning new technologies, experimenting with ideas, and developing projects that solve real-world problems. I'm always looking for opportunities to improve my technical skills and turn ideas into working solutions.
 
 ---
 
 🎓 Education
 
-- B.Tech in Computer Science and Engineering
-- B.Tech Minor in Robotics
+- B.Tech – Computer Science and Engineering
+- B.Tech Minor – Robotics
 
 ---
 
 💻 Technical Skills
 
-Programming Languages
-
-"Python" "C" "C++" "Java" "JavaScript" "PHP" "MATLAB" "Assembly"
-
-Web Development
-
-"React" "HTML" "CSS" "FastAPI" "Django (Basic)"
-
-Machine Learning & Data Science
-
-"NumPy" "Pandas" "Scikit-learn" "Seaborn" "Machine Learning" "YOLO"
-
-Database & Tools
-
-"MySQL" "Git" "GitHub" "Shell Scripting"
+Category| Technologies & Skills
+Programming Languages| Python, C, C++, Java, JavaScript, PHP, MATLAB, Assembly
+Frontend Development| React, HTML, CSS
+Backend Development| FastAPI, Django (Basic)
+Machine Learning & Data Science| NumPy, Pandas, Scikit-learn, Seaborn, Machine Learning
+Computer Vision| YOLO
+Database| MySQL
+Tools & Other Skills| Git, GitHub, Shell Scripting
 
 ---
 
 🚀 Featured Projects
 
-🤖 MCP Guard
+🛡️ MCP Guard
 
-A security-focused project designed to improve the security of systems built around the Model Context Protocol (MCP).
+A security-focused project aimed at improving the security and reliability of applications built around the Model Context Protocol (MCP).
 
 🚁 Drone-Based Stampede Prediction System
 
@@ -47,31 +42,31 @@ A computer vision project that uses drone imagery and YOLO to analyse crowd scen
 
 🌱 Crop Yield Prediction
 
-A machine learning project focused on predicting agricultural crop yield using relevant data and predictive modelling.
+A machine learning project focused on predicting agricultural crop yield using data-driven predictive modelling.
 
 🏠 House Price Prediction
 
-A supervised machine learning project that applies Linear Regression to predict house prices.
+A supervised machine learning project using Linear Regression to estimate house prices based on relevant features.
 
 📝 Student Diary Application
 
-A full-stack web application built using React, FastAPI, and MySQL.
+A full-stack web application developed using React, FastAPI, and MySQL, designed to help students maintain their daily learning records.
 
 🎓 Student Attendance Tracking System
 
-A web-based attendance management application developed using PHP.
+A web-based application developed using PHP to manage and track student attendance.
 
-🔧 Robotic Pipeline Inspection System
+🤖 Robotic Pipeline Inspection System
 
-A robotics project in which a robot captures images from inside pipelines and reports identified observations to the concerned authorities.
+A robotics project involving a robot that captures images from inside pipelines and reports observations and potential issues to the concerned authorities.
 
 ---
 
 🧠 Areas of Interest
 
-- Artificial Intelligence & Machine Learning
+- Artificial Intelligence and Machine Learning
 - Computer Vision
-- Robotics & Autonomous Systems
+- Robotics and Autonomous Systems
 - Full-Stack Development
 - Cybersecurity
 - DevOps
@@ -81,8 +76,8 @@ A robotics project in which a robot captures images from inside pipelines and re
 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Soorajsam1110&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soorajsam1110&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Soorajsam1110&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soorajsam1110&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages"/>
 </p>---
 
 🤝 Let's Connect
@@ -97,5 +92,5 @@ A robotics project in which a robot captures images from inside pipelines and re
 </p>---
 
 <p align="center">
-  <i>Always learning, building, and exploring new possibilities.</i> 🚀
+  <i>Learning continuously. Building meaningfully. Exploring beyond boundaries.</i> 🚀
 </p>
