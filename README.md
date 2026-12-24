@@ -17,16 +17,46 @@ I enjoy learning new technologies, experimenting with ideas, and developing proj
 
 ---
 
-💻 Technical Skills
+## 💻 Technical Skills
 
-Category| Technologies & Skills
-Programming Languages| Python, C, C++, Java, JavaScript, PHP, MATLAB, Assembly
-Frontend Development| React, HTML, CSS
-Backend Development| FastAPI, Django (Basic)
-Machine Learning & Data Science| NumPy, Pandas, Scikit-learn, Seaborn, Machine Learning
-Computer Vision| YOLO
-Database| MySQL
-Tools & Other Skills| Git, GitHub, Shell Scripting
+<table>
+  <thead>
+    <tr>
+      <th>Technical Category</th>
+      <th>Skills and Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Programming Languages</b></td>
+      <td>Python, C, C++, Java, JavaScript, PHP, MATLAB, Assembly</td>
+    </tr>
+    <tr>
+      <td><b>Frontend Development</b></td>
+      <td>React, HTML, CSS</td>
+    </tr>
+    <tr>
+      <td><b>Backend Development</b></td>
+      <td>FastAPI, Django (Basic)</td>
+    </tr>
+    <tr>
+      <td><b>Machine Learning & Data Science</b></td>
+      <td>NumPy, Pandas, Scikit-learn, Seaborn, Machine Learning</td>
+    </tr>
+    <tr>
+      <td><b>Computer Vision</b></td>
+      <td>YOLO</td>
+    </tr>
+    <tr>
+      <td><b>Database</b></td>
+      <td>MySQL</td>
+    </tr>
+    <tr>
+      <td><b>Tools & Other Skills</b></td>
+      <td>Git, GitHub, Shell Scripting</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
